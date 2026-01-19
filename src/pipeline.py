@@ -8,11 +8,11 @@ import time
 from pathlib import Path
 from typing import List, Optional, Dict, Any
 
-from config import PipelineConfig, config as default_config
-from models import Article, PipelineResult
-from preprocessing import DataPreprocessor, DataLoader
-from predictor import BaseSentimentPredictor, create_predictor
-from evaluation import Evaluator
+from src.config import PipelineConfig, config as default_config
+from src.models import Article, PipelineResult
+from src.preprocessing import DataPreprocessor, DataLoader
+from src.predictor import BaseSentimentPredictor, create_predictor
+from src.evaluation import Evaluator
 
 
 logger = logging.getLogger(__name__)

@@ -55,7 +55,7 @@ class Article:
             id=article_id or data.get("id", str(hash(data.get("title", "")))),
             title=data.get("title", ""),
             text=data.get("textversion", data.get("text", "")),
-            true_sentiment=data.get("sentiment"),
+            true_sentiment=data.get("keyMessage"),
             predicted_sentiment=data.get("predicted_sentiment"),
             confidence=data.get("confidence"),
             date_publication=data.get("date_publication"),

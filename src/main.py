@@ -19,11 +19,11 @@ import sys
 from pathlib import Path
 
 # Add src to path
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from config import PipelineConfig
-from pipeline import SentimentAnalysisPipeline, BatchProcessor
-from preprocessing import DataPreprocessor
+from src.config import PipelineConfig
+from src.pipeline import SentimentAnalysisPipeline, BatchProcessor
+from src.preprocessing import DataPreprocessor
 
 
 def setup_logging(verbose: bool = False) -> None:

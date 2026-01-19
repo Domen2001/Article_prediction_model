@@ -11,9 +11,9 @@ try:
 except ImportError:
     Anthropic = None
 
-from models import Article, PredictionResult
-from config import PipelineConfig, config as default_config
-from predictor import BaseSentimentPredictor
+from src.models import Article, PredictionResult
+from src.config import PipelineConfig, config as default_config
+from src.predictor import BaseSentimentPredictor
 
 logger = logging.getLogger(__name__)
 
@@ -53,8 +53,8 @@ class ClaudeSentimentPredictor(BaseSentimentPredictor):
 
 Artikel tekst: {text}
 
-Hoe wordt {company} gepresenteerd in dit artikel? Analyseer specifiek de presentatie van {company} (niet het algemene onderwerp).
-Classificeer als: slecht (negatief over {company}), neutraal (geen oordeel over {company}), of goed (positief over {company})."""
+Hoe wordt de kernboodschap van {company} overgenomen in dit artikel? Analyseer specifiek de kernboodschap van {company} (niet het algemene onderwerp).
+Classificeer als: slecht (tegenstrijdige boodschap), neutraal (feitelijke berichtgeving zonder kernwaarden), of goed (campagne, persbericht of duidelijke kernwaarden)."""
     
     def predict(self, article: Article) -> PredictionResult:
         """Predict sentiment for a single article."""

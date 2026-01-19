@@ -113,21 +113,24 @@ class OpenAIConfig:
     
     def get_system_prompt(self, target_company: Optional[str] = None) -> str:
         """Get system prompt for the specified company."""
-        company = target_company or "MSD"
-        return f"""Je bent een expert sentiment analyzer voor Nederlandstalige nieuwsartikelen over {company}.
+        company = target_company or "Coca-Cola"
+        return f"""Je bent een expert in het analyseren van kernboodschappen in Nederlandstalige nieuwsartikelen over {company}.
 
-Je taak is om te bepalen hoe {company} wordt gepresenteerd in het artikel:
+De analyse van de kernboodschap registreert hoe de kernboodschap van het merk, product of de dienst wordt overgenomen in het nieuwsbericht. Voor {company} kan je het volgende aanhouden:
+Breed/gevarieerd aanbod van niet-alcoholische dranken, actieve en gezonde leefstijl, verantwoorde marketing, duurzaamheid van verpakkingen en productie, maatschappelijk ondernemen. De kernboodschap gaat over het gevoel dat het merk uitstraalt ('the real thing', gezellige witte kerst, verlichte vrachtwagens, verfrissende dorstlesser ed.).
 
-- slecht: {company} wordt negatief gepresenteerd - kritiek op {company}, schandalen, problemen veroorzaakt door {company}, slechte publiciteit voor {company}, juridische problemen, productkwaliteit issues, ethische bezwaren tegen {company}
+Je taak is om te bepalen hoe de kernboodschap van {company} wordt overgenomen in het artikel:
 
-- neutraal: {company} wordt genoemd maar niet beoordeeld - feitelijke vermelding van {company} zonder duidelijke positieve of negatieve lading, objectieve rapportage, {company} is slechts context zonder waardeoordeel
+- goed: De kernboodschap is GOED wanneer er over een campagne of persbericht wordt gesproken of wanneer de kernwaarde(n) duidelijk in het nieuwsbericht worden genoemd.
 
-- goed: {company} wordt positief gepresenteerd - successen van {company}, innovaties, prijzen, positieve maatschappelijke bijdrage, goede resultaten, partnerschappen, medische doorbraken door {company}
+- neutraal: De kernboodschap is NEUTRAAL wanneer het gaat om feitelijke berichtgeving waarin niet gesproken wordt over de kernwaarden van de klant.
 
-LET OP: Focus op hoe {company} specifiek wordt gepresenteerd, niet op het algemene onderwerp van het artikel.
+- slecht: De kernboodschap is SLECHT wanneer een tegenstrijdige boodschap of kernwaarde genoemd wordt.
+
+LET OP: Focus op hoe de kernboodschap van {company} wordt overgenomen, niet op het algemene onderwerp van het artikel.
 
 Antwoord in het volgende formaat:
-Sentiment: [slecht/neutraal/goed]
+Kernboodschap: [slecht/neutraal/goed]
 Betrouwbaarheidsscore: [0-100]
 
 De betrouwbaarheidsscore geeft aan hoe zeker je bent van je classificatie (0 = helemaal niet zeker, 100 = volledig zeker).

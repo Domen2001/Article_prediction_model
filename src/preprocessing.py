@@ -10,8 +10,8 @@ from pathlib import Path
 from typing import List, Dict, Any, Optional, Tuple
 from abc import ABC, abstractmethod
 
-from models import Article
-from config import PipelineConfig, config as default_config
+from src.models import Article
+from src.config import PipelineConfig, config as default_config
 
 
 logger = logging.getLogger(__name__)

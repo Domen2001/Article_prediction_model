@@ -15,8 +15,8 @@ try:
 except ImportError:
     OpenAI = None  # Will be handled in SentimentPredictor
 
-from models import Article, Batch, PredictionResult
-from config import PipelineConfig, config as default_config
+from src.models import Article, Batch, PredictionResult
+from src.config import PipelineConfig, config as default_config
 
 
 logger = logging.getLogger(__name__)
@@ -87,8 +87,8 @@ class GPT52SentimentPredictor(BaseSentimentPredictor):
 
 Artikel tekst: {text}
 
-Hoe wordt {company} gepresenteerd in dit artikel? Analyseer specifiek de presentatie van {company} (niet het algemene onderwerp).
-Classificeer als: slecht (negatief over {company}), neutraal (geen oordeel over {company}), of goed (positief over {company}).
+Hoe wordt de kernboodschap van {company} overgenomen in dit artikel? Analyseer specifiek de kernboodschap van {company} (niet het algemene onderwerp).
+Classificeer als: slecht (tegenstrijdige boodschap), neutraal (feitelijke berichtgeving zonder kernwaarden), of goed (campagne, persbericht of duidelijke kernwaarden).
 
 Geef ook een betrouwbaarheidsscore (0-100) die aangeeft hoe zeker je bent van je classificatie."""
     

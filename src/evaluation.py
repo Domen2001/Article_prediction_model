@@ -17,8 +17,8 @@ from sklearn.metrics import (
     classification_report,
 )
 
-from models import Article, EvaluationMetrics, PredictionResult
-from config import PipelineConfig, config as default_config
+from src.models import Article, EvaluationMetrics, PredictionResult
+from src.config import PipelineConfig, config as default_config
 
 
 logger = logging.getLogger(__name__)
