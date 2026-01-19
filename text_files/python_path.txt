@@ -1,0 +1,1 @@
+export PATH="/c/Users/DomenvanSoest/AppData/Local/Programs/Python/Python313:/c/Users/DomenvanSoest/AppData/Local/Programs/Python/Python313/Scripts:$PATH"

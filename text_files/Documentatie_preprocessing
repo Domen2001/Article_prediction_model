@@ -1,0 +1,10 @@
+Delete quotations within text
+Clean up weird enters
+Clean up unsupported symbols in texts
+
+To preprocess the data:
+python fix_quotation.py : textversion
+python fix_quotation.py : title
+
+python test_newlines.py : textversion
+python test_newlines.py : title

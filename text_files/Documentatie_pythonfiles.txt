@@ -1,0 +1,5 @@
+Cleanjson.py: Cleaning data, removing duplicates, removing missing sentiment/branding values, removing textversion data which is incomplete
+Evaluate_branding: Plot graphs, show metrics of branding
+Fix_json_quotes: Problem with quotations in textversion -> fix it
+Get_sentiment_text: Only get the sentiment or branding from a large file
+Test_read_file: Checks the json file made by sqlyog

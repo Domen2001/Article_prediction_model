@@ -1,0 +1,6 @@
+Step 1: baseline model, with some noisy
+Step 2: baseline model, noisy filtered outputs
+Step 3: Feature engineering -> prediction worse
+Step 4: Increasing word count -> prediction 3% better
+Step 5: 5 epochs, new BERT model (robBert) -> training, new baseline of 0.76
+Step 6: Add subject to the data, which word is the most important so the model will look at the context and code

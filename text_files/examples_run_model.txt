@@ -1,0 +1,11 @@
+# MSD (default)
+python sentiment_model.py
+
+# Pfizer with binary classification
+python sentiment_model.py Pfizer "negative,positive"
+
+# Novartis with custom labels
+python sentiment_model.py Novartis "bad,neutral,good"
+
+# Johnson & Johnson with 5-point scale
+python sentiment_model.py JJ "very_negative,negative,neutral,positive,very_positive"
